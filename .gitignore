@@ -1,0 +1,11 @@
+venv/
+ENV/
+.env
+__pycache__/
+*.pyc
+*.pkl
+*.csv
+*.xlsx
+.DS_Store
+.vscode/
+.idea/
